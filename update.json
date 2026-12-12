@@ -1,0 +1,11 @@
+{
+  "version": "1.1.1",
+  "date": "2026-12-12",
+  "notes": [
+    "First automatic update test"
+  ],
+  "url": "https://raw.githubusercontent.com/astrowithai/kundli-updates/main/kundli-pro-1.1.1.html",
+  "sha256": "88baecf6c7f55ca8a203bf72317d380fb9b1b8453c71dd5490bc5d545e0d1193",
+  "size": 2853933,
+  "signature": "I4Z4GTJoPXv3EoV9414NQxc0PSwt7o3kqjRHRhfvijBiGZ42tciho4dz2IUwYW5SEgT3Z0kMHTM/d2OpJ5RuCw=="
+}
