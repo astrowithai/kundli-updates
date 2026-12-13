@@ -1,15 +1,13 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.7",
   "date": "2026-12-13",
   "notes": [
-    "New Instant prediction: ask any life question (KP cuspal sub lord + ruling planets)",
-    "Question bank of 266 life events, each with its KP houses",
-    "Auto-suggest in the Instant prediction search box",
-    "Save & show Kundli button on the New Kundli form",
-    "Fixed: saving no longer deletes older clients or their notes"
+    "Past dates now respect the right age for each event",
+    "Promotion, divorce, second child and similar events wait for the event they depend on",
+    "Repeating events show the most recent past period"
   ],
-  "url": "https://raw.githubusercontent.com/astrowithai/kundli-updates/main/kundli-pro-1.2.4.html",
-  "sha256": "b7334a67131e809f775e2cb7f88ebb6b74b2841b18b504d87e23649ffa26d85b",
-  "size": 3071363,
-  "signature": "KPs0HuGQm1jKvGf8lbzOccWE0HNsd9h1P0Vrk906YnXNqZqytVTu2pDIZg5aqlQdouX7E3VxnZFXzFUZ1DbbDw=="
+  "url": "https://raw.githubusercontent.com/astrowithai/kundli-updates/main/kundli-pro-1.2.7.html",
+  "sha256": "c6068e77e6fc7d292fdadc1bfef57b79eaef1ff63d301e138f3dc0c517ce12d8",
+  "size": 3084197,
+  "signature": "ns30qgzhutZYJTjA6BH2bTwU9wAa6wOCfmfNeSSwKP1N0j6lHHDvtPgHqfbCZ4ZqZuWpKZKcMhfiCsw2LUXcDw=="
 }
