@@ -1,12 +1,12 @@
 {
-  "version": "1.1.9",
+  "version": "1.2.3",
   "date": "2026-12-13",
   "notes": [
-    "Accuracy scale for BTR results (±30 s to ±30 min)",
-    "CIL Method naming"
+    "New Instant prediction: ask any life question (KP cuspal sub lord + ruling planets)",
+    "61-event question bank with date ranges and clarifications"
   ],
-  "url": "https://raw.githubusercontent.com/astrowithai/kundli-updates/main/kundli-pro-1.1.9.html",
-  "sha256": "1e4b051a3e2599b32f953a49a8fb28cbb4a7b8be13835dca47518cc4654bf011",
-  "size": 2926531,
-  "signature": "LAnZsaUJzNlRdkgfosJNJ01FDBt/cmtEeQE7H+qQ9Oz1ug9H6nAyRRneJDJXwy255sS9BOUS7zp91fn+s6wlDA=="
+  "url": "https://raw.githubusercontent.com/astrowithai/kundli-updates/main/kundli-pro-1.2.3.html",
+  "sha256": "fbcae24a0d09aedf28cc69c67e207e49e0009128e19db1f0d6368a3d2f9b5ad3",
+  "size": 3021117,
+  "signature": "8G40mk/D3j9W0GENeNEHgxtmgdcIh3rNhWecDUS0fTuXsF/bJrTuAvzbkonWNrSeQFpDDSyEKFJnbdN6fJk+Ag=="
 }
