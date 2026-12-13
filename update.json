@@ -1,12 +1,12 @@
 {
-  "version": "1.1.2",
-  "date": "2026-12-12",
+  "version": "1.1.9",
+  "date": "2026-12-13",
   "notes": [
-    "Fresh new look: dashboard, cards and forms",
-    "Beautiful new update popup with what's new"
+    "Accuracy scale for BTR results (±30 s to ±30 min)",
+    "CIL Method naming"
   ],
-  "url": "https://raw.githubusercontent.com/astrowithai/kundli-updates/main/kundli-pro-1.1.2.html",
-  "sha256": "c1f9ed934dc379b93f31a6ff10c01a3e3e52d371f856af0b030793d9b05bc87f",
-  "size": 2875086,
-  "signature": "lq56dJV4snBh0K+HylIu2IDkyihLBwfmZG7BH9z3MOZfjGJWraE5kwRa1HBnaePHrGHH9QoWVuKugcKxaMcCAw=="
+  "url": "https://raw.githubusercontent.com/astrowithai/kundli-updates/main/kundli-pro-1.1.9.html",
+  "sha256": "1e4b051a3e2599b32f953a49a8fb28cbb4a7b8be13835dca47518cc4654bf011",
+  "size": 2926531,
+  "signature": "LAnZsaUJzNlRdkgfosJNJ01FDBt/cmtEeQE7H+qQ9Oz1ug9H6nAyRRneJDJXwy255sS9BOUS7zp91fn+s6wlDA=="
 }
