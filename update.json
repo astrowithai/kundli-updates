@@ -1,13 +1,13 @@
 {
-  "version": "1.2.7",
+  "version": "1.2.8",
   "date": "2026-12-13",
   "notes": [
-    "Past dates now respect the right age for each event",
-    "Promotion, divorce, second child and similar events wait for the event they depend on",
-    "Repeating events show the most recent past period"
+    "KP prediction engine: 266 life events with category buttons and search",
+    "Every event shows its time period, the wider Bhukti window and the reason for each period lord",
+    "Events with no period explain why"
   ],
-  "url": "https://raw.githubusercontent.com/astrowithai/kundli-updates/main/kundli-pro-1.2.7.html",
-  "sha256": "c6068e77e6fc7d292fdadc1bfef57b79eaef1ff63d301e138f3dc0c517ce12d8",
-  "size": 3084197,
-  "signature": "ns30qgzhutZYJTjA6BH2bTwU9wAa6wOCfmfNeSSwKP1N0j6lHHDvtPgHqfbCZ4ZqZuWpKZKcMhfiCsw2LUXcDw=="
+  "url": "https://raw.githubusercontent.com/astrowithai/kundli-updates/main/kundli-pro-1.2.8.html",
+  "sha256": "c19da11336b125c63abc373f0419d375dad8596d5f5461a3dd4eaeaab48716bd",
+  "size": 3092545,
+  "signature": "LEstQLFXn0pai/P+nqWrMpARv2PnK5x7GrPHaEdgUyarVCr1EyGtXCgUvX2Klsdlkm/2BBS4OwhoRFKKy66zAA=="
 }
