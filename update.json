@@ -1,11 +1,11 @@
 {
-  "version": "1.3.7",
+  "version": "1.3.8",
   "date": "2026-12-14",
   "notes": [
-    "Name card: birth details as compact chips on one line, styled differently from the planet chips"
+    "DB System: ruling planets now show their role (DL, L-SL, L-NL, L-Sub, M-SL, M-NL, M-Sub, Agent)"
   ],
-  "url": "https://raw.githubusercontent.com/astrowithai/kundli-updates/main/kundli-pro-1.3.7.html",
-  "sha256": "f8f984e751e0eee0c394cc180a10f7a02c0f9855778d9010878bdb108b256faf",
-  "size": 3164312,
-  "signature": "/t/CNjoiIgZ3eyC4ousi7wLcHG16Xs5LABUh3Gtg2ieggZrAwTNEdSf+keqxRdTPEk7sGNmSJRGezF4/G3m6AA=="
+  "url": "https://raw.githubusercontent.com/astrowithai/kundli-updates/main/kundli-pro-1.3.8.html",
+  "sha256": "83a7e634de7377d869c7601f573be1544513b832ef1c85a40c75fe50486973d6",
+  "size": 3165673,
+  "signature": "vRA9LNUKBOjmSrRggKr0S7B8OKy4iLGWg1tIcpwID7M+NB3VDukBvaj7nbAchW3OJG4omRAgBuibz2UjC0omCQ=="
 }
